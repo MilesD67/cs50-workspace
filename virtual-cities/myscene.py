@@ -134,7 +134,8 @@ def setup_lights(scene):
 
 def setup_cameras(scene):
     scene.add_camera(0, 0, 0, 0)
-    scene.add_camera(0.00,2.00,-40.00, 180)
+    scene.add_camera(0, 0, 0, 0)
+    scene.add_camera(0,10,-40, 180)
     scene.add_camera(20, 8, 20, 0)
 
 def draw_castle(scene, cx, cz):
