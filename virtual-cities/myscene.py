@@ -19,23 +19,21 @@ def main():
 
     # TODO (Task 1): call draw_tree to plant a tree. Remember to pass scene first!
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -50, 10, ry=50+20*i) #treegroup 1
+     # FOREST SURROUNDING NIGHTWING KINGDOM
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -75, 10, ry=50+20*i) #treegroup 1
+    for row, z in enumerate(range(-450, 451, 50)):
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -100, 10, ry=50+20*i) #treegroup 1
+        # Offset every second row for a more natural forest
+        offset = 25 if row % 2 == 0 else 0
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -125, 10, ry=100+20*i) #treegroup 1
+        for x in range(-450 + offset, 451, 50):
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -150, 10, ry=100+20*i) #treegroup 1
+            # Keep the castle and bridge area clear
+            if -110 <= x <= 110 and -155 <= z <= 110:
+                continue
 
-    for i in range(75):
-        add_treegroup(scene, -350+20*i, -175, 10, ry=100+20*i) #treegroup 1
+            # Plant tree groups around the map
+            add_treegroup(scene, x, z, 10, ry=(x + z) % 360)
 
 
     add_mountainrange(scene, 450, 0, 0) #mountainrange 1
