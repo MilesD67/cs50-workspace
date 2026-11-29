@@ -21,10 +21,11 @@ def main():
 
      # DENSE FOREST AROUND NIGHTWING KINGDOM
 
+    for z in range(-475, 476, 25):
+for x in range(-475, 476, 25):
 
-
-    import random
-    random.seed(12)
+import random
+random.seed(12)
 
 for z in range(-475, 476, 40):
     for x in range(-475, 476, 40):
@@ -50,8 +51,6 @@ for z in range(-475, 476, 40):
                 x + random.randint(-12, 12),
                 z + random.randint(-12, 12)
             )
-
-
 
     add_mountainrange(scene, 450, 0, 0) #mountainrange 1
     add_mountainrange(scene, -450, 100, 0, ry=180) #mountainrange 2
