@@ -128,7 +128,7 @@ def draw_castle(scene, cx, cz):
 
     import math
 
-    # Castle colours
+    # Castle colours that I want
     stone = (105, 105, 115)
     dark_stone = (65, 65, 75)
     roof = (35, 35, 50)
@@ -136,23 +136,23 @@ def draw_castle(scene, cx, cz):
     gold = (210, 170, 55)
     window = (20, 25, 45)
 
-    # COURTYARD FLOOR
+    # Floor
     scene.add_box(cx, 1, cz, 88, 2, 78, 120, 115, 105)
 
-    # BACK WALL
+    # Back Wall
     scene.add_box(cx, 20, cz+42, 100, 40, 6, *stone)
 
-    # LEFT WALL
+    # Left wall
     scene.add_box(cx-47, 20, cz, 6, 40, 84, *stone)
 
-    # RIGHT WALL
+    # Right wall
     scene.add_box(cx+47, 20, cz, 6, 40, 84, *stone)
 
-    # FRONT WALL
+    # Front wall
     scene.add_box(cx-32, 20, cz-42, 40, 40, 6, *stone)
     scene.add_box(cx+32, 20, cz-42, 40, 40, 6, *stone)
 
-    # WALL ABOVE ENTRANCE
+    # Wall above entrance
     scene.add_box(cx, 36, cz-42, 24, 8, 6, *dark_stone)
 
     # FRONT AND BACK WALL BATTLEMENTS
@@ -176,7 +176,6 @@ def draw_castle(scene, cx, cz):
         (cx-47, cz+42),
         (cx+47, cz+42)
     ]
-
     for x, z in tower_positions:
 
         # Tower body
