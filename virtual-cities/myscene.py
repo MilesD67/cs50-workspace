@@ -155,21 +155,21 @@ def draw_castle(scene, cx, cz):
     # Wall above entrance
     scene.add_box(cx, 36, cz-42, 24, 8, 6, *dark_stone)
 
-    # FRONT AND BACK WALL BATTLEMENTS
+    # Front and back wall decor
     for i in range(10):
         x = cx - 45 + i*10
 
         scene.add_box(x, 44, cz-42, 5, 6, 6, *dark_stone)
         scene.add_box(x, 44, cz+42, 5, 6, 6, *dark_stone)
 
-    # SIDE WALL BATTLEMENTS
+    # Side wall decor
     for i in range(9):
         z = cz - 35 + i*9
 
         scene.add_box(cx-47, 44, z, 6, 6, 5, *dark_stone)
         scene.add_box(cx+47, 44, z, 6, 6, 5, *dark_stone)
 
-    # FOUR CORNER TOWERS
+    # Four towers
     tower_positions = [
         (cx-47, cz-42),
         (cx+47, cz-42),
@@ -187,7 +187,7 @@ def draw_castle(scene, cx, cz):
         # Gold roof decoration
         scene.add_sphere(x, 91, z, 1.5, *gold)
 
-        # Tower battlements
+        # Tower decor
         for i in range(8):
             angle = i * math.pi / 4
 
