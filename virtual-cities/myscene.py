@@ -5,7 +5,6 @@ Instructions and Documentation:
 https://gist.github.com/mrsharp-milken/21c48a631c51849a83bf6f05ea9c8b86
 """
 
-from Scene3D import Scene3D
 
 
 from Scene3D import Scene3D
