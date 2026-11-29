@@ -253,6 +253,29 @@ def draw_castle(scene, cx, cz):
     # GOLD CASTLE EMBLEM
     scene.add_sphere(cx, 42, cz-50, 2, *gold)
 
+def add_bush(scene, cx, cz):
+
+    group = scene.add_group(cx, 0, cz, 0, 0, 0)
+
+    # Dark green bush colours
+    green1 = (25, 75, 35)
+    green2 = (35, 100, 40)
+    green3 = (45, 115, 50)
+
+    # Main bush made from spheres
+    group.add_sphere(0, 3, 0, 4, *green1)
+
+    # Smaller overlapping circles
+    group.add_sphere(-3, 3, 1, 3, *green2)
+    group.add_sphere(3, 3, 1, 3, *green2)
+    group.add_sphere(0, 4, -3, 3, *green3)
+    group.add_sphere(0, 5, 2, 3, *green3)
+
+    # Small ground-level leaves
+    group.add_sphere(-4, 1.5, 0, 2, *green1)
+    group.add_sphere(4, 1.5, 0, 2, *green1)
+
+
 
 def add_ground(scene):
     # Add a large gray box for the ground
