@@ -124,7 +124,123 @@ def setup_cameras(scene):
     scene.add_camera(0, 2, -40, 180)
     scene.add_camera(20, 8, 20, 0)
 
-def draw_castle(scene, 0, 0) #nightwing kingdom castle
+def draw_castle(scene, cx, cz):
+
+    import math
+
+    # Castle colours
+    stone = (105, 105, 115)
+    dark_stone = (65, 65, 75)
+    roof = (35, 35, 50)
+    wood = (95, 48, 20)
+    gold = (210, 170, 55)
+    window = (20, 25, 45)
+
+    # COURTYARD FLOOR
+    scene.add_box(cx, 1, cz, 88, 2, 78, 120, 115, 105)
+
+    # BACK WALL
+    scene.add_box(cx, 20, cz+42, 100, 40, 6, *stone)
+
+    # LEFT WALL
+    scene.add_box(cx-47, 20, cz, 6, 40, 84, *stone)
+
+    # RIGHT WALL
+    scene.add_box(cx+47, 20, cz, 6, 40, 84, *stone)
+
+    # FRONT WALL
+    scene.add_box(cx-32, 20, cz-42, 40, 40, 6, *stone)
+    scene.add_box(cx+32, 20, cz-42, 40, 40, 6, *stone)
+
+    # WALL ABOVE ENTRANCE
+    scene.add_box(cx, 36, cz-42, 24, 8, 6, *dark_stone)
+
+    # FRONT AND BACK WALL BATTLEMENTS
+    for i in range(10):
+        x = cx - 45 + i*10
+
+        scene.add_box(x, 44, cz-42, 5, 6, 6, *dark_stone)
+        scene.add_box(x, 44, cz+42, 5, 6, 6, *dark_stone)
+
+    # SIDE WALL BATTLEMENTS
+    for i in range(9):
+        z = cz - 35 + i*9
+
+        scene.add_box(cx-47, 44, z, 6, 6, 5, *dark_stone)
+        scene.add_box(cx+47, 44, z, 6, 6, 5, *dark_stone)
+
+    # FOUR CORNER TOWERS
+    tower_positions = [
+        (cx-47, cz-42),
+        (cx+47, cz-42),
+        (cx-47, cz+42),
+        (cx+47, cz+42)
+    ]
+
+    for x, z in tower_positions:
+
+        # Tower body
+        scene.add_cylinder(x, 32, z, 9, 64, *dark_stone)
+
+        # Pointed roof
+        scene.add_cone(x, 77, z, 12, 26, *roof)
+
+        # Gold roof decoration
+        scene.add_sphere(x, 91, z, 1.5, *gold)
+
+        # Tower battlements
+        for i in range(8):
+            angle = i * math.pi / 4
+
+            bx = x + 9 * math.cos(angle)
+            bz = z + 9 * math.sin(angle)
+
+            scene.add_box(bx, 66, bz, 4, 7, 4, *stone)
+
+    # CENTRAL KEEP
+    scene.add_box(cx, 24, cz+7, 42, 48, 40, *stone)
+
+    # KEEP ROOF
+    scene.add_cone(cx, 59, cz+7, 27, 24, *roof)
+
+    # FRONT WINDOWS
+    for x in [-14, -7, 7, 14]:
+        scene.add_box(cx+x, 30, cz-13, 3, 8, 1, *window)
+
+    # BACK WINDOWS
+    for x in [-14, -7, 7, 14]:
+        scene.add_box(cx+x, 30, cz+27, 3, 8, 1, *window)
+
+    # SIDE WINDOWS
+    for z in [-5, 7, 19]:
+        scene.add_box(cx-21, 30, cz+z, 1, 8, 3, *window)
+        scene.add_box(cx+21, 30, cz+z, 1, 8, 3, *window)
+
+    # WOODEN ENTRANCE GATE
+    scene.add_box(cx-6, 12, cz-45, 12, 24, 3, *wood)
+    scene.add_box(cx+6, 12, cz-45, 12, 24, 3, *wood)
+
+    # GATE SUPPORTS
+    for y in [5, 12, 19]:
+        scene.add_box(cx, y, cz-47, 24, 2, 1, *dark_stone)
+
+    # GOLD GATE HANDLES
+    scene.add_sphere(cx-3, 12, cz-49, 1, *gold)
+    scene.add_sphere(cx+3, 12, cz-49, 1, *gold)
+
+    # BRIDGE
+    scene.add_box(cx, 1, cz-62, 26, 2, 30, 100, 100, 105)
+
+    # BRIDGE SIDE WALLS
+    scene.add_box(cx-14, 3, cz-62, 2, 5, 30, *dark_stone)
+    scene.add_box(cx+14, 3, cz-62, 2, 5, 30, *dark_stone)
+
+    # ENTRANCE DECORATIONS
+    scene.add_box(cx, 40, cz-47, 28, 3, 4, *dark_stone)
+
+    # GOLD CASTLE EMBLEM
+    scene.add_sphere(cx, 42, cz-50, 2, *gold)
+
 
 def add_ground(scene):
     # Add a large gray box for the ground
