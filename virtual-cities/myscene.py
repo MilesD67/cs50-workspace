@@ -21,33 +21,35 @@ def main():
 
      # DENSE FOREST AROUND NIGHTWING KINGDOM
 
+
+
     import random
     random.seed(12)
 
-    for z in range(-475, 476, 25):
-        for x in range(-475, 476, 25):
+for z in range(-475, 476, 40):
+    for x in range(-475, 476, 40):
 
-            # Leave space for the castle and bridge
-            if -115 <= x <= 115 and -160 <= z <= 115:
-                continue
+        # Leave space for the castle and bridge
+        if -115 <= x <= 115 and -160 <= z <= 115:
+            continue
 
-            # Randomly spread the trees
-            if random.random() < 0.85:
-                add_treegroup(
-                    scene,
-                    x + random.randint(-8, 8),
-                    z + random.randint(-8, 8),
-                    random.randint(9, 14),
-                    ry=random.randint(0, 360)
-                )
+        # Randomly spread the trees
+        if random.random() < 0.65:
+            add_treegroup(
+                scene,
+                x + random.randint(-8, 8),
+                z + random.randint(-8, 8),
+                random.randint(9, 14),
+                ry=random.randint(0, 360)
+            )
 
-            # Add bushes between the trees
-            if random.random() < 0.75:
-                add_bush(
-                    scene,
-                    x + random.randint(-12, 12),
-                    z + random.randint(-12, 12)
-                )
+        # Add bushes between the trees
+        if random.random() < 0.45:
+            add_bush(
+                scene,
+                x + random.randint(-12, 12),
+                z + random.randint(-12, 12)
+            )
 
 
 
