@@ -209,72 +209,67 @@ def draw_castle(scene, cx, cz):
 
             scene.add_box(bx, 66, bz, 4, 7, 4, *stone)
 
-    # CENTRAL KEEP
+    # Main courtyard
     scene.add_box(cx, 24, cz+7, 42, 48, 40, *stone)
 
-    # KEEP ROOF
+    # Roof
     scene.add_cone(cx, 59, cz+7, 27, 24, *roof)
 
-    # FRONT WINDOWS
+    # Front windows
     for x in [-14, -7, 7, 14]:
         scene.add_box(cx+x, 30, cz-13, 3, 8, 1, *window)
 
-    # BACK WINDOWS
+    # Back windows
     for x in [-14, -7, 7, 14]:
         scene.add_box(cx+x, 30, cz+27, 3, 8, 1, *window)
 
-    # SIDE WINDOWS
+    # Side windows
     for z in [-5, 7, 19]:
         scene.add_box(cx-21, 30, cz+z, 1, 8, 3, *window)
         scene.add_box(cx+21, 30, cz+z, 1, 8, 3, *window)
 
-    # WOODEN ENTRANCE GATE
+    # Gate
     scene.add_box(cx-6, 12, cz-45, 12, 24, 3, *wood)
     scene.add_box(cx+6, 12, cz-45, 12, 24, 3, *wood)
 
-    # GATE SUPPORTS
+    # Gate supports
     for y in [5, 12, 19]:
         scene.add_box(cx, y, cz-47, 24, 2, 1, *dark_stone)
 
-    # GOLD GATE HANDLES
+    # Gold doorknobs
     scene.add_sphere(cx-3, 12, cz-49, 1, *gold)
     scene.add_sphere(cx+3, 12, cz-49, 1, *gold)
 
-    # BRIDGE
+    # Bridge
     scene.add_box(cx, 1, cz-62, 26, 2, 30, 100, 100, 105)
-
-    # BRIDGE SIDE WALLS
     scene.add_box(cx-14, 3, cz-62, 2, 5, 30, *dark_stone)
     scene.add_box(cx+14, 3, cz-62, 2, 5, 30, *dark_stone)
 
-    # ENTRANCE DECORATIONS
+    # Entrance decor
     scene.add_box(cx, 40, cz-47, 28, 3, 4, *dark_stone)
 
-    # GOLD CASTLE EMBLEM
+    # Gold decor
     scene.add_sphere(cx, 42, cz-50, 2, *gold)
 
 def add_bush(scene, cx, cz):
 
     group = scene.add_group(cx, 0, cz, 0, 0, 0)
 
-    # Dark green bush colours
+    # Bush colours
     green1 = (25, 75, 35)
     green2 = (35, 100, 40)
     green3 = (45, 115, 50)
 
     # Main bush made from spheres
     group.add_sphere(0, 3, 0, 4, *green1)
-
-    # Smaller overlapping circles
     group.add_sphere(-3, 3, 1, 3, *green2)
     group.add_sphere(3, 3, 1, 3, *green2)
     group.add_sphere(0, 4, -3, 3, *green3)
     group.add_sphere(0, 5, 2, 3, *green3)
 
-    # Small ground-level leaves
+    # Leaves
     group.add_sphere(-4, 1.5, 0, 2, *green1)
     group.add_sphere(4, 1.5, 0, 2, *green1)
-
 
 
 def add_ground(scene):
