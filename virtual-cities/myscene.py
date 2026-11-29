@@ -14,7 +14,7 @@ def main():
     setup_cameras(scene)
     add_ground(scene)
 
-    # Draw three snowmen in different places
+    draw_castle(scene, 0, 0)
 
 
     # TODO (Task 1): call draw_tree to plant a tree. Remember to pass scene first!
@@ -109,6 +109,7 @@ def add_treegroup(scene, cx, cz, height, ry=0):
 # Task 2 and beyond: define your own functions!
 
 
+
 # All functions need "scene" as the first parameter
 # cx and cz say where the snowman's center goes
 
@@ -122,6 +123,8 @@ def setup_cameras(scene):
     scene.add_camera(0, 2, 0, 0)
     scene.add_camera(0, 2, -40, 180)
     scene.add_camera(20, 8, 20, 0)
+
+def draw_castle(scene, 0, 0) #nightwing kingdom castle
 
 def add_ground(scene):
     # Add a large gray box for the ground
