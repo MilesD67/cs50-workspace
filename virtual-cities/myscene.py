@@ -19,21 +19,36 @@ def main():
 
     # TODO (Task 1): call draw_tree to plant a tree. Remember to pass scene first!
 
-     # FOREST SURROUNDING NIGHTWING KINGDOM
+     # DENSE FOREST AROUND NIGHTWING KINGDOM
 
-    for row, z in enumerate(range(-450, 451, 50)):
+    import random
+    random.seed(12)
 
-        # Offset every second row for a more natural forest
-        offset = 25 if row % 2 == 0 else 0
+    for z in range(-475, 476, 25):
+        for x in range(-475, 476, 25):
 
-        for x in range(-450 + offset, 451, 50):
-
-            # Keep the castle and bridge area clear
-            if -110 <= x <= 110 and -155 <= z <= 110:
+            # Leave space for the castle and bridge
+            if -115 <= x <= 115 and -160 <= z <= 115:
                 continue
 
-            # Plant tree groups around the map
-            add_treegroup(scene, x, z, 10, ry=(x + z) % 360)
+            # Randomly spread the trees
+            if random.random() < 0.85:
+                add_treegroup(
+                    scene,
+                    x + random.randint(-8, 8),
+                    z + random.randint(-8, 8),
+                    random.randint(9, 14),
+                    ry=random.randint(0, 360)
+                )
+
+            # Add bushes between the trees
+            if random.random() < 0.75:
+                add_bush(
+                    scene,
+                    x + random.randint(-12, 12),
+                    z + random.randint(-12, 12)
+                )
+
 
 
     add_mountainrange(scene, 450, 0, 0) #mountainrange 1
