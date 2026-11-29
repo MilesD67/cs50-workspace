@@ -21,8 +21,7 @@ def main():
 
      # DENSE FOREST AROUND NIGHTWING KINGDOM
 
-for z in range(-475, 476, 25):
-for x in range(-475, 476, 25):
+# DENSE FOREST AROUND NIGHTWING KINGDOM
 
 import random
 random.seed(12)
