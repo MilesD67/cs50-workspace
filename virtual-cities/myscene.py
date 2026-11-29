@@ -69,7 +69,7 @@ def main():
     # Atmosphere
     draw_moon_and_stars(scene)
 
-    scene.save_scene("overgrown_ruins.html", "The Overgrown Ruins")
+    scene.save_scene("myscene.html", "The Overgrown Ruins")
 
 
 # ============================================================
