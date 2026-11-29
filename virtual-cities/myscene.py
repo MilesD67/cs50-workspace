@@ -42,7 +42,7 @@ def main():
     draw_towers(scene)
     draw_cave_lights(scene)
 
-    scene.save_scene("old_night_kingdom.html", "The Old Night Kingdom")
+    scene.save_scene("myscene.html", "The Old Night Kingdom")
 
 
 # ============================================================
