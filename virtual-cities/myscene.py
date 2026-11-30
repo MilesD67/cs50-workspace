@@ -64,11 +64,11 @@ def main():
     add_mountainrange(scene, -450, 100, 0, ry=180)
     add_mountainrange(scene, 400, 150, 450)
     add_mountainrange(scene, 400, -450, 0, ry=90)
-    add_mountainrange(scene, -400, 450, 0, ry=90)
+    add_mountainrange(scene, 300, 450, 0, ry=90)
     add_mountainrange(scene, -100, 400, 0, ry=90)
     add_mountainrange(scene, 150, -400, 0, ry=90)
     add_mountainrange(scene, 750, -400, 0, ry=90)
-    add_mountainrange(scene, -250, -200, -200, ry=90)
+    add_mountainrange(scene, -400, -200, -200, ry=320)
     add_mountainrange(scene, -450, 300, -200, ry=60)
 
 
