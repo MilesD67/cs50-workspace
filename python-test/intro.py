@@ -1,6 +1,11 @@
+import program
+
 
 WIDTH = 300
 HEIGHT = 300
 
 def draw():
-    screen.fill((128, 0, 0))
+    scree.clear()
+    scene.draw.filled_circle((400, 300), 30, 'red')
+
+    pgzrun.go()
