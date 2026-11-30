@@ -4,6 +4,7 @@ WIDTH = 300
 HEIGHT = 300
 
 def draw():
-    screen.fill((128, 0, 0))
-    
+    screen.clear()
+    screne.draw.filled_circle((400, 300), 30, 'blue')
+
 pgzrun.go()
