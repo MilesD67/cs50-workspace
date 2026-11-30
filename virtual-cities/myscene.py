@@ -11,9 +11,9 @@ import random
 import math
 
 
-# ==================================================
+
 # MAIN FUNCTION
-# ==================================================
+
 
 def main():
     scene = Scene3D()
@@ -25,9 +25,9 @@ def main():
     # Build the castle
     draw_castle(scene, 0, 0)
 
-    # ==============================================
+
     # DENSE FOREST AROUND NIGHTWING KINGDOM
-    # ==============================================
+
 
     random.seed(12)
 
@@ -56,9 +56,9 @@ def main():
                     z + random.randint(-12, 12)
                 )
 
-    # ==============================================
+
     # MOUNTAIN RANGES
-    # ==============================================
+
 
     add_mountainrange(scene, 450, 0, 0)
     add_mountainrange(scene, -450, 100, 0, ry=180)
@@ -71,16 +71,16 @@ def main():
     add_mountainrange(scene, -250, -200, -200, ry=90)
     add_mountainrange(scene, -450, 300, -200, ry=60)
 
-    # ==============================================
+
     # SAVE THE SCENE
-    # ==============================================
+
 
     scene.save_scene("myscene.html", "NightWing Kingdom")
 
 
-# ==================================================
+
 # TREE GROUPS
-# ==================================================
+
 
 def add_treegroup(scene, cx, cz, height, ry=0):
 
@@ -117,9 +117,9 @@ def add_treegroup(scene, cx, cz, height, ry=0):
     group.add_cone(3, 11.25, 15, 2, 7, 0, 50, 0)
 
 
-# ==================================================
+
 # BUSHES
-# ==================================================
+
 
 def add_bush(scene, cx, cz):
 
@@ -141,9 +141,9 @@ def add_bush(scene, cx, cz):
     group.add_sphere(4, 1.5, 0, 2, *green1)
 
 
-# ==================================================
+
 # LIGHTING
-# ==================================================
+
 
 def setup_lights(scene):
 
@@ -153,9 +153,9 @@ def setup_lights(scene):
     scene.add_point_light(0, 0, 100, 200, 200, 200, 1.0)
 
 
-# ==================================================
+
 # CAMERAS
-# ==================================================
+
 
 def setup_cameras(scene):
 
@@ -167,9 +167,9 @@ def setup_cameras(scene):
 
 
 
-# ==================================================
+
 # CASTLE
-# ==================================================
+
 
 def draw_castle(scene, cx, cz):
 
@@ -282,9 +282,9 @@ def draw_castle(scene, cx, cz):
     scene.add_sphere(cx, 42, cz-50, 2, *gold)
 
 
-# ==================================================
+
 # GROUND AND ENVIRONMENT
-# ==================================================
+
 
 def add_ground(scene):
 
@@ -301,9 +301,9 @@ def add_ground(scene):
     scene.add_box(-500, -25, 0, 10, 1050, 2000, 4, 4, 38)
 
 
-# ==================================================
+
 # MOUNTAIN RANGES
-# ==================================================
+
 
 def add_mountainrange(scene, cx, cz, height, ry=0):
 
@@ -320,9 +320,6 @@ def add_mountainrange(scene, cx, cz, height, ry=0):
     group.add_cone(0, 200, -220, 40, 125, 255, 255, 255)
 
 
-# ==================================================
-# OPTIONAL MESHES
-# ==================================================
 
 def add_meshes(scene):
 
@@ -344,8 +341,5 @@ def add_meshes(scene):
     )
 
 
-# ==================================================
-# RUN THE PROGRAM
-# ==================================================
 
 main()
