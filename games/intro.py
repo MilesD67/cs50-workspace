@@ -18,10 +18,16 @@ def update():
 
 def on_mouse_down(pos):
     if alien.collidepoint(pos):
-        sounds.eep.play()
-        alien.image = 'alien_hurt'
-        time.sleep(1)
-        alien.image = 'alien'
+        set_alien_hurt()
+
+
+def set_alien_hurt():
+    alien.image = 'alien_hurt'
+    sounds.eep.play()
+
+
+def set_alien_normal():
+    alien.image = 'alien'
     else:
         print("You missed me!")
 
