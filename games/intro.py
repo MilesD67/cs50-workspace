@@ -20,6 +20,8 @@ def on_mouse_down(pos):
     if alien.collidepoint(pos):
         sounds.eep.play()
         alien.image = 'alien_hurt'
+        time.sleep(1)
+        alien.image = 'alien'
     else:
         print("You missed me!")
 
