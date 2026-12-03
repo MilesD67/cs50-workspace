@@ -25,7 +25,6 @@ def on_mouse_down(pos):
     else:
         print("You missed me!")
 
-time.sleep()
 
 pgzrun.go()
 
