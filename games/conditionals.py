@@ -5,6 +5,7 @@ HEIGHT = 600
 
 alien = Actor('alien')
 alien.pos = 400, 300
+speed = 10
 
 
 def draw():
@@ -17,19 +18,19 @@ def update():
 
 def move_alien():
     if keyboard.right:
-        alien.x += 2
+        alien.x += speed
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
     if keyboard.left:
     # then...
-        alien.x += -2
+        alien.x += -speed
 
     if keyboard.up:
-        alien.y += -2
+        alien.y += -speed
 
     if keyboard.down:
-        alien.y += 2
+        alien.y += speed
 
     if alien.x > WIDTH:
         # then...
@@ -42,7 +43,6 @@ def move_alien():
     if alien.y < 0:
         alien.y = 300
 
-speed = 700
 
 
 
