@@ -13,6 +13,9 @@ def draw():
     screen.draw.text(str(alien.x), (10, 10), color="black")
 
 def update():
+    move_alien()
+
+def move_alien():
     if keyboard.right:
         alien.x += 2
     # Get started:
