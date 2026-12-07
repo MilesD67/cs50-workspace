@@ -21,6 +21,8 @@ def update():
 
 def move_ball():
     ball.x += 3
+    ball.y += 3
+
 
 
 def move_alien():
@@ -50,7 +52,7 @@ def move_alien():
     if alien.y < 0:
         alien.y = 300
 
-  
+
 
 
 
