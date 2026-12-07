@@ -24,7 +24,6 @@ def move_ball():
     ball.y += 3
 
 
-
 def move_alien():
     if keyboard.right:
         alien.x += speed
