@@ -1,36 +1,23 @@
 import pgzrun
 
+WIDTH = 800
+HEIGHT = 600
 
 alien = Actor('alien')
-alien.topright = 0, 10
+alien.pos = 400, 300
 
-WIDTH = 500
-HEIGHT = alien.height + 20
 
 def draw():
-    screen.clear()
+    screen.fill("white")
     alien.draw()
+    screen.draw.text(str(alien.x), (10, 10), color="black")
 
 def update():
-    alien.left += 2
-    if alien.left > WIDTH:
-        alien.right = 0
+    if keyboard.right:
+        alien.x += 2
+    # Get started:
+    # Add controls so the alien can move in all 4 directions
 
-def on_mouse_down(pos):
-    if alien.collidepoint(pos):
-        set_alien_hurt()
-
-
-def set_alien_hurt():
-    alien.image = 'alien_hurt'
-    sounds.eep.play()
-
-
-def set_alien_normal():
-    alien.image = 'alien'
-else:
-        print("You missed me!")
 
 
 pgzrun.go()
-
