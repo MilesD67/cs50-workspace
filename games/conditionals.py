@@ -34,13 +34,10 @@ def move_alien():
     if keyboard.left:
     # then...
         alien.x += -speed
-
     if keyboard.up:
         alien.y += -speed
-
     if keyboard.down:
         alien.y += speed
-
     if alien.x > WIDTH:
         # then...
         # set alien x to the middle
