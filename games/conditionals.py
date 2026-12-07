@@ -18,8 +18,11 @@ def update():
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
-if keyboard.left:
+    if keyboard.left:
     # then...
+        alien.x += -2
+
+    if keyboard.up:
         alien.x += -2
 
 
