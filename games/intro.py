@@ -28,7 +28,7 @@ def set_alien_hurt():
 
 def set_alien_normal():
     alien.image = 'alien'
-    else:
+else:
         print("You missed me!")
 
 
