@@ -4,6 +4,7 @@ WIDTH = 800
 HEIGHT = 600
 
 alien = Actor('alien')
+ball = Actor('ball')
 alien.pos = 400, 300
 speed = 10
 
@@ -11,10 +12,16 @@ speed = 10
 def draw():
     screen.fill("black")
     alien.draw()
+    ball.draw()
     screen.draw.text(str(alien.x), (10, 10), color="black")
 
 def update():
     move_alien()
+    move_ball()
+
+def move_ball():
+    ball.x += 3
+
 
 def move_alien():
     if keyboard.right:
@@ -43,10 +50,7 @@ def move_alien():
     if alien.y < 0:
         alien.y = 300
 
-    if _____:
-    then ____
-
-
+  
 
 
 
