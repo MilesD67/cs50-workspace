@@ -39,8 +39,7 @@ def update():
     if alien.y < 0:
         alien.y = 300
 
-def move_alien():
-    
+
 
 
 
