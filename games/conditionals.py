@@ -28,10 +28,10 @@ def update():
     if keyboard.down:
         alien.y += 2
 
-    if alien.x > 800:
+    if alien.x > WIDTH:
         # then...
         # set alien x to the middle
-        alien.x += 800
+        alien.x < 800
 
 
 
