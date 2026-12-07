@@ -42,7 +42,7 @@ def move_alien():
     if alien.y < 0:
         alien.y = 300
 
-
+speed = 700
 
 
 
