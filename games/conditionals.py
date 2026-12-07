@@ -28,11 +28,12 @@ def update():
     if keyboard.down:
         alien.y += 2
 
-    if alien.x > WIDTH:
-    # then...
-    set alien x to the left
+    if alien.x > 800:
+        # then...
+        # set alien x to the middle
+        alien.x += 800
 
-    alien.x = 200
+
 
 
 pgzrun.go()
