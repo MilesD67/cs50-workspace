@@ -31,7 +31,13 @@ def update():
     if alien.x > WIDTH:
         # then...
         # set alien x to the middle
-        alien.x < 800
+        alien.x = 400
+    if alien.x < 0:
+        alien.x = 400
+    if alien.y > HEIGHT:
+        alien.y = 300
+    if alien.y < 0:
+        alien.y = 300
 
 
 
