@@ -23,7 +23,10 @@ def update():
         alien.x += -2
 
     if keyboard.up:
-        alien.x += -2
+        alien.y += -2
+
+    if keyboard.down:
+        alien.y += 2
 
 
 pgzrun.go()
