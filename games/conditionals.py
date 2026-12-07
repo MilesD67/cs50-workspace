@@ -18,9 +18,9 @@ def update():
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
-if ____:
+if keyboard.right:
     # then...
-    ____
+    keyboard.left
 
 
 pgzrun.go()
