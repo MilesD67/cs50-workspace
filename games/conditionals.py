@@ -15,8 +15,7 @@ lives = 3
 
 if the alien touches the ball
 then lose a life
-def my_func():
-    global lives # You can copy this line
+
 
 def draw():
     screen.fill("white")
