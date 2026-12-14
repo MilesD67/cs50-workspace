@@ -23,6 +23,11 @@ def update():
 def move_ball():
     ball.x += 3
     ball.y += 3
+if ball.x > WIDTH:
+    ball.x = 100
+    
+if ball.y > HEIGHT:
+    ball.y = 100
 
 
 def move_alien():
@@ -38,6 +43,7 @@ def move_alien():
         alien.y += -speed
     if keyboard.down:
         alien.y += speed
+
     if alien.x > WIDTH:
         # then...
         # set alien x to the middle
