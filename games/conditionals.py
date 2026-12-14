@@ -27,9 +27,9 @@ def move_ball():
     ball.x += ball.vx
     ball.y += ball.vy
 if ball.vx > WIDTH or ball.left < 0:
-    ball.vx = -ball.vx
+    ball.vx = ball.vx
 if ball.vy < 0 or ball.bottom > HEIGHT:
-    ball.vy = -ball.vy
+    ball.vy = ball.vy
 
 # if ball.y > HEIGHT:
 #     ball.y = 100
