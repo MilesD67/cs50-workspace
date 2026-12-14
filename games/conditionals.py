@@ -62,7 +62,7 @@ def update():
     # If the alien touches the ball, send the alien back to the middle
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
-        lices = lives-1
+        lives = lives-1
 # def my_func():
 #     global lives # You can copy this line
 
