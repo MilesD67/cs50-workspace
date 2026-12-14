@@ -59,6 +59,8 @@ def update():
     move_alien()
     move_ball()
 
+
+
     # If the alien touches the ball, send the alien back to the middle
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
@@ -66,5 +68,7 @@ def update():
 # def my_func():
 #     global lives # You can copy this line
 
+    if lives == 0:
+       print("Game over!")
 
 pgzrun.go()
