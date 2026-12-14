@@ -65,9 +65,9 @@ def update():
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
         lives = lives-1
-# def my_func():
-#     global lives # You can copy this line
-
+    if state == "playing":
+        move_alien()
+        move_ball()
     if lives == 0:
        print("GAME OVER")
 
