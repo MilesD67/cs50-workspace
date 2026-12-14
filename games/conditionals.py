@@ -64,6 +64,7 @@ def update():
     # If the alien touches the ball, send the alien back to the middle
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
+        
 
 
 pgzrun.go()
