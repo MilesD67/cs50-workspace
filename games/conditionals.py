@@ -13,6 +13,9 @@ ball.vx = 3
 ball.vy = 4
 lives = 3
 
+if the alien touches the ball
+then lose a life
+
 def draw():
     screen.fill("white")
     alien.draw()
