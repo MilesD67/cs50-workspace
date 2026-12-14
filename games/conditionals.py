@@ -62,6 +62,8 @@ def update():
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
         then lose a life
+def my_func():
+    global lives # You can copy this line
 
 
 pgzrun.go()
