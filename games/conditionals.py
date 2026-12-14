@@ -11,7 +11,7 @@ ball = Actor('ball')
 ball.pos = 40, 40
 ball.vx = 3
 ball.vy = 4
-
+lives
 
 def draw():
     screen.fill("white")
