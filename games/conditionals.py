@@ -13,9 +13,6 @@ ball.vx = 3
 ball.vy = 4
 lives = 3
 
-if the alien touches the ball
-then lose a life
-
 
 def draw():
     screen.fill("white")
@@ -64,7 +61,7 @@ def update():
     # If the alien touches the ball, send the alien back to the middle
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
-        
+        then lose a life
 
 
 pgzrun.go()
