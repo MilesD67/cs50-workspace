@@ -69,6 +69,6 @@ def update():
 #     global lives # You can copy this line
 
     if lives == 0:
-       print("Game over!")
+       print("Game not over!")
 
 pgzrun.go()
