@@ -11,13 +11,13 @@ ball = Actor('ball')
 ball.pos = 40, 40
 ball.vx = 3
 ball.vy = 4
-lives
+lives = 3
 
 def draw():
     screen.fill("white")
     alien.draw()
     ball.draw()
-    screen.draw.text(str(alien.x), (10, 10), color="black")
+    screen.draw.text(str(lives), (10, 10), color="black")
 
 
 def move_alien():
