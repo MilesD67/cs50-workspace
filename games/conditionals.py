@@ -6,6 +6,7 @@ HEIGHT = 600
 alien = Actor('alien')
 ball = Actor('ball')
 alien.pos = 400, 300
+ball.pos = 30, 30
 speed = 10
 ball.speed = 40
 ball.vx = 3
