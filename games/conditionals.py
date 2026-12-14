@@ -12,7 +12,7 @@ ball.pos = 40, 40
 ball.vx = 3
 ball.vy = 4
 lives = 3
-
+state = "playing"
 
 def draw():
     screen.fill("white")
@@ -70,8 +70,6 @@ def update():
 
     if lives == 0:
        print("GAME OVER")
-if lives > 0:
-then move the alien and the ball
 
 
 pgzrun.go()
