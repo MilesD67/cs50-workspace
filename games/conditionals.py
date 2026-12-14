@@ -6,7 +6,8 @@ HEIGHT = 600
 alien = Actor('alien')
 ball = Actor('ball')
 alien.pos = 400, 300
-speed = 30
+speed = 10
+ball.speed = 40
 
 
 def draw():
