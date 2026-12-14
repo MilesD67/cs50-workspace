@@ -71,4 +71,7 @@ def update():
     if lives == 0:
        print("Game not over!")
 
+    if lives > 0:
+        then move the alien and the ball
+
 pgzrun.go()
