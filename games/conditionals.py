@@ -11,7 +11,7 @@ ball.speed = 40
 
 
 def draw():
-    screen.fill("black")
+    screen.fill("white")
     alien.draw()
     ball.draw()
     screen.draw.text(str(alien.x), (10, 10), color="black")
