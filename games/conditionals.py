@@ -8,6 +8,8 @@ ball = Actor('ball')
 alien.pos = 400, 300
 speed = 10
 ball.speed = 40
+ball.vx = 3
+ball.vy = 4
 
 
 def draw():
@@ -21,17 +23,17 @@ def update():
     move_ball()
 
 def move_ball():
-    ball.x += 3
-    ball.y += 3
-if ball.x > WIDTH:
-    ball.x = 100
-if ball.x < 0:
-    ball.x = 0
+    ball.x += ball.vx
+    ball.y += ball.vy
+if ball.vx > WIDTH or ball.left < 0:
+    ball.vx = -ball.vx
+if ball.vy < 0 or ball.bottom > HEIGHT:
+    ball.vy = -ball.vy
 
-if ball.y > HEIGHT:
-    ball.y = 100
-if ball.y < 0:
-    ball.y = 0
+# if ball.y > HEIGHT:
+#     ball.y = 100
+# if ball.y < 0:
+#     ball.y = 0
 
 
 def move_alien():
