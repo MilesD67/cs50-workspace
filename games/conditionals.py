@@ -25,9 +25,13 @@ def move_ball():
     ball.y += 3
 if ball.x > WIDTH:
     ball.x = 100
-    
+if ball.x < 0:
+    ball.x = 0
+
 if ball.y > HEIGHT:
     ball.y = 100
+if ball.y < 0:
+    ball.y = 0
 
 
 def move_alien():
@@ -45,11 +49,10 @@ def move_alien():
         alien.y += speed
 
     if alien.x > WIDTH:
-        # then...
-        # set alien x to the middle
         alien.x = 400
     if alien.x < 0:
         alien.x = 400
+
     if alien.y > HEIGHT:
         alien.y = 300
     if alien.y < 0:
