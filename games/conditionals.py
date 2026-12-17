@@ -20,8 +20,7 @@ def draw():
         alien.draw()
         ball.draw()
         screen.draw.text(str(lives), (10, 10), color="black")
-    else:
-        state == "GAME OVER"
+    if state == "GAME OVER":
         screen.draw.text("GAME OVER", (300, 0, 0), color="black")
         screen.fill("red")
 
