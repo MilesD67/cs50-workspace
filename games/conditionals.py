@@ -60,19 +60,21 @@ def move_ball():
 
 
 def update():
-    global lives
+    global lives, state
     move_alien()
     move_ball()
 
 
 
-    # If the alien touches the ball, send the alien back to the middle
+
     if alien.colliderect(ball):
         alien.pos = WIDTH / 2, HEIGHT / 2
         lives = lives-1
+
     if state == "playing":
         move_alien()
         move_ball()
+        
         if alien.colliderect(ball):
             alien.pos = WIDTH / 2, HEIGHT / 2
             lives -= 1
