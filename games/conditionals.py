@@ -71,6 +71,9 @@ def update():
     if lives == 0:
        print("GAME OVER")
 
-    
+    if ____:
+    ____
+    else:
+    ____
 
 pgzrun.go()
