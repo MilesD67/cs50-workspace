@@ -16,9 +16,10 @@ state = "playing"
 
 def draw():
     screen.fill("white")
-    alien.draw()
-    ball.draw()
-    screen.draw.text(str(lives), (10, 10), color="black")
+    if state == "playing":
+        alien.draw()
+        ball.draw()
+        screen.draw.text(str(lives), (10, 10), color="black")
     else:
         state == "game over"
         screen.draw.text("GAME OVER", (300, 0, 0))
