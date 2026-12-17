@@ -80,8 +80,8 @@ def update():
             lives -= 1
             ball.pos = 40, 40
 
-    if lives = 0:
-       print("GAME OVER")
+    if lives <= 0:
+       state = "GAME OVER"
 
 
 pgzrun.go()
