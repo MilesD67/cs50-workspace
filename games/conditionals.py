@@ -22,7 +22,7 @@ def draw():
         screen.draw.text(str(lives), (10, 10), color="black")
     else:
         state == "game over"
-        screen.draw.text("GAME OVER", (300, 0, 0))
+        screen.draw.text("GAME OVER", (300, 0, 0), color="black")
         screen.fill("red")
 
 
@@ -74,7 +74,7 @@ def update():
     if state == "playing":
         move_alien()
         move_ball()
-        
+
         if alien.colliderect(ball):
             alien.pos = WIDTH / 2, HEIGHT / 2
             lives -= 1
