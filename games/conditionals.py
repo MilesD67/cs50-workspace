@@ -73,6 +73,11 @@ def update():
     if state == "playing":
         move_alien()
         move_ball()
+        if alien.colliderect(ball):
+            alien.pos = WIDTH / 2, HEIGHT / 2
+            lives -= 1
+            ball.pos = 40, 40
+
     if lives == 0:
        print("GAME OVER")
 
