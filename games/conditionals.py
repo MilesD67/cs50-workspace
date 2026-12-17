@@ -19,6 +19,10 @@ def draw():
     alien.draw()
     ball.draw()
     screen.draw.text(str(lives), (10, 10), color="black")
+    else:
+        state == "game over"
+        screen.draw.text("GAME OVER", (300, 0, 0))
+        screen.fill("red")
 
 
 def move_alien():
@@ -71,9 +75,5 @@ def update():
     if lives == 0:
        print("GAME OVER")
 
-    if ____:
-    ____
-    else:
-    ____
 
 pgzrun.go()
