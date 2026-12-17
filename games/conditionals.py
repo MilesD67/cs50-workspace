@@ -15,6 +15,7 @@ lives = 3
 state = "playing"
 
 def draw():
+    global state
     screen.fill("white")
     if state == "playing":
         alien.draw()
